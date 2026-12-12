@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "I didn't drop you; your 47 devices staged an intervention, "
-    "and I was the only one honest enough to blink."
+    "Sorry I dropped you — the neighbour's microwave started "
+    "screaming at 2.4 gigahertz and I panicked."
 )
 
 
